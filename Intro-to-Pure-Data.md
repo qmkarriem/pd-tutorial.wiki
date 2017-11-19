@@ -69,7 +69,7 @@ Radio buttons display or select one option out of several. Like sliders, they ta
 ![Radio Buttons](pd-tutorial/images/radioButtons(1).png)
 
 Toggles can used as on/off switches, or to indicate an on or off state. Like the other UI elements listed here, a toggle can take a number as an input, and outputs a number. The difference is that a toggle always outputs a 1 or 0. Clicking on a toggle when outside edit mode changes the state: if it is on, clicking it turns it off, and vice-versa. Toggles can take any input — if a toggle receives a zero, it’ll appear as an empty box, and output a zero. If it receives a 1 (or any value other than zero), it’ll appear as a box with an “X” inside, and output a 1 (even if the value it received wasn’t a 1 — if the toggle receives anything other than a 0, it will output a 1). You can create a toggle by pressing **Shift + Command + T** or by clicking **Put > Toggle** in the PD program menu.
-![Toggles](pd-tutorial/images/toggles.png)
+![Toggles](https://github.com/qmkarriem/pd-tutorial/blob/master/images/toggles.png?raw=true)
 
 ***
 # The Properties Window
