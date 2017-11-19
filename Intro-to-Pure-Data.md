@@ -90,3 +90,5 @@ Then create another new object box and type 'receive myNumber' into it. Create a
 If you’ve done this correctly, the value of the second number box (the one connected to the receive) should change when you change the value of the first one (the one connected to the send).
 
 In this example, we used a matching identifier (‘myNumber’) to determine where the data from the send should go. If we changed the identifier on the [send] object, but not on the [receive], the two would no longer be connected. We can also transmit data from a single [send] object to multiple receives by using the same identifier on the [send] and each of the [receives] where we want the data transmitted. Note that you can abbreviate the names of the [send] and [receive] objects as [s] and [r].
+
+[https://youtu.be/2YieNHzMmU8](https://youtu.be/2YieNHzMmU8)
