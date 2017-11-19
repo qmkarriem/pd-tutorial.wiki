@@ -43,6 +43,7 @@ Here are the box types you’ll need to get started:
 
 * Comment Boxes simply allow us to display text and numbers in our patches. Comments don’t have any effect on the function of the patch, but are critical for understanding the intent and function of the patches we create. You should use comments with the idea that they will help other people (and potentially yourself at a later time) understand what your patch does, or is supposed to do. You can create a comment box by pressing **Command + 5** or clicking **Put > Comment** in the PD program menu.
 
+[https://youtu.be/XFx2HvOfS9o](https://youtu.be/XFx2HvOfS9o)
 ***
 # Connecting Boxes with Patchcords
 Once you’ve created some box types, you’ll be able to connect them to one another. Most boxes have one or more inlets and outlets. 
@@ -66,7 +67,7 @@ Radio buttons display or select one option out of several. Like sliders, they ta
 Toggles can used as on/off switches, or to indicate an on or off state. Like the other UI elements listed here, a toggle can take a number as an input, and outputs a number. The difference is that a toggle always outputs a 1 or 0. Clicking on a toggle when outside edit mode changes the state: if it is on, clicking it turns it off, and vice-versa. Toggles can take any input — if a toggle receives a zero, it’ll appear as an empty box, and output a zero. If it receives a 1 (or any value other than zero), it’ll appear as a box with an “X” inside, and output a 1 (even if the value it received wasn’t a 1 — if the toggle receives anything other than a 0, it will output a 1). You can create a toggle by pressing **Shift + Command + T** or by clicking **Put > Toggle** in the PD program menu.
 
 ***
-**The Properties Window**
+# The Properties Window
 When we create boxes and UI elements in PD, we have the ability to make certain changes to them. For number boxes, sliders, radio buttons and toggles, we can change the size, shape and color of each. This can help us organize our patches in ways that makes sense when we go to use them later — making some elements larger or otherwise more prominent can be helpful.
 
 The most important properties we can manage for our UI elements and number boxes are the upper and lower limits. We use these to set maximum and minimum values to ensure that the numerical values we’re dealing with are appropriate to our purposes. Some common ranges we’ll deal with are 0 to 1 (for amplitude/volume), 0 to 127 (for MIDI values) and 20 to 20000 (for frequency/pitch). You’ll want to make sure you’re using ranges intentionally and with understanding of the context you’re using them in.
@@ -78,6 +79,8 @@ Most often, you’ll see:
 *Label: some text that you can type to remind you what you’re using that box for. You can usually control the font and font size of the label and where it is positioned in relation to the box.
 *Background, Front, Label Color
 *Upper and Lower Limits
+
+[https://youtu.be/uOaZaQ1N7WY](https://youtu.be/uOaZaQ1N7WY)
 
 ***
 # Using Sends and Receives
