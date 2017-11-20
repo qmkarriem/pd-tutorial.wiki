@@ -27,8 +27,6 @@ If you connect the output of one number box to the input of another, nothing hap
 # Message Boxes and Instantaneous Data
 If you remember the assignment where you connected a message box to a [print] object, you’ll note that the print object didn’t simply print your name to the PD window immediately as soon as you connected the outlet of the message box to the input of the [print] object. You had to activate the movement of data from the outlet of the message box to the inlet of the [print] object. In that case, you did so by simply clicking on the message box. When you click a message box, the data (text, numbers, lists, etc.) contained inside is sent from the outlet. There are ways to activate a message box automatically (without clicking on it) that we’ll cover later.
 
-
-***
 There are different kinds of object boxes that deal with the two different kinds of data. The [osc~], [dac~] and [adc~] objects, which we’ve seen, all generate or process signals. The [print] object, on the other hand, processes instantaneous data. Many PD objects will prevent you from connecting signals to inlets meant for instantaneous data, and vice-versa.
 
 Several object boxes (even the ones that process or create signals) can use instantaneous data as a parameter. For example, we can use a number box to change the frequency of an [osc~] object - even though the [osc~] object generates a signal.
