@@ -1,1 +1,6 @@
-[Intro to Pure Data](https://github.com/qmkarriem/pd-tutorial/wiki/00.Intro-to-Pure-Data)
+1. [Intro to Pure Data](https://github.com/qmkarriem/pd-tutorial/wiki/00.Intro-to-Pure-Data)
+1. [What is Digital Audio?](https://github.com/qmkarriem/pd-tutorial/wiki/01.What-is-Digital-Audio%3F)
+1. [Control Data, Part I](https://github.com/qmkarriem/pd-tutorial/wiki/02.Control-Data,-Part-I)
+1. [Signal Processing, Part I](https://github.com/qmkarriem/pd-tutorial/wiki/03.Signal-Processing,-Part-I)
+1. [Control Data, Part II](https://github.com/qmkarriem/pd-tutorial/wiki/04.Control-Data,-Part-II)
+1. [Filters & Delays](https://github.com/qmkarriem/pd-tutorial/wiki/05.Filters-&-Delays)
