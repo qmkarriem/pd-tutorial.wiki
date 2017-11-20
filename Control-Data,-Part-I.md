@@ -3,7 +3,9 @@
 One of the first and most essential things to understand about PD is the difference between a signal, which is a continuous data stream, and instantaneous data, which is often used to control a patch and its objects. There are object boxes that process both. A signal object, as previously discussed, is visually distinct from other kinds of object boxes because they have a tilde (‘\~’) in the object name. Signals can be used for control functions as well (as we’ll see later in the course), but for now we'll use signals as an audio stream that we can connect to the [dac\~] object and hear through our speakers. Think of control data, whether instantaneous or continuous, as the numbers and data we use to change the ways our signals behave.
 
 A really easy way to distinguish data types visually is by the style of patch cord. Note the difference in thickness of the connection between two signal objects and two boxes that work with instantaneous data.
+
 ![](ph)
+
 Message and number boxes deal exclusively in instantaneous data, rather than signals. What this means is that the data is sent from the outlet of a message or number box only when it changes or is “activated” in some way.
 
 Object boxes, on the other hand, may work with either instantaneous data or signals. While instantaneous data is only sent when some change or ‘event’ happens, signals run continuously, with default PD settings sending 44,100 numbers (samples), one at a time every second when DSP is on, and nothing at all when DSP is off.
