@@ -1,1 +1,1 @@
-Welcome to the pd-tutorial wiki!
+[Intro to Pure Data](https://github.com/qmkarriem/pd-tutorial/wiki/00.Intro-to-Pure-Data)
