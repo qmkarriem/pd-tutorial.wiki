@@ -4,7 +4,7 @@ One of the first and most essential things to understand about PD is the differe
 
 A really easy way to distinguish data types visually is by the style of patch cord. Note the difference in thickness of the connection between two signal objects and two boxes that work with instantaneous data.
 
-![](ph)
+![signal vs. instantaneous data](https://github.com/qmkarriem/pd-tutorial/blob/master/images/sigData.png?raw=true)
 
 Message and number boxes deal exclusively in instantaneous data, rather than signals. What this means is that the data is sent from the outlet of a message or number box only when it changes or is “activated” in some way.
 
@@ -46,10 +46,19 @@ Some of the first objects we'll need to know for managing control data in PD are
 
 The [+] object adds two numbers together. Numeric values that come into the hot inlet are added to the object’s parameter, which should be another numeric value. Here’s a quick example that should demonstrate a few principles that are fundamental to all control data operations in PD:
 
+![Hot & Cold 1](https://github.com/qmkarriem/pd-tutorial/blob/master/images/hotCold1.png?raw=true)
+
 1. Any change in instantaneous data that comes into a hot inlet causes an object to perform its function. If we create a new object box and type “+ 5” inside, we’ve made a [+] object and given it a parameter of 5. You should note that the [+] object has two inlets and one outlet. If we connect the outlet of a number box to the left  (“hot”) inlet of the [+] object, and then connect the outlet of the [+] object to the inlet of another number box, we can change the values of the first number box and see instantaneous changes in the value displayed by the second number box. The value that comes into the hot inlet is immediately added to the parameter of the [+] object - any change in instantaneous data that comes into a hot inlet causes an object to perform its function. In this case, the function of the [+] object is to add two numbers together.
+
+![Hot & Cold 2](https://github.com/qmkarriem/pd-tutorial/blob/master/images/hotCold2.png?raw=true)
+
 1. Sending a value to the cold inlet of an instantaneous data object overrides the default parameter(s) of that object. So, what good is a cold inlet? After you’ve changed the value in the cold inlet (let’s say you changed it to 8), change the value in the number box connected to the hot inlet. Note what happens in the number box we’ve connected to the outlet of the [+] object. We’re now adding 8 to any value that comes into the hot inlet instead of 5. Sending a value to the cold inlet of an instantaneous data object updates the parameter of that object. Even though the value inside the object box still reads [+ 5], we’ve overridden that parameter with a new value of 8. In this case, 5 is the default value. If we saved the patch and re-opened it, the default parameter of 5 would apply again.
 
+![Hot & Cold 3](https://github.com/qmkarriem/pd-tutorial/blob/master/images/hotCold3.png?raw=true)
+
 The other arithmetic objects follow this same pattern of operation, and otherwise work the ways you would expect:
+
+![Arithmetic Objects](https://github.com/qmkarriem/pd-tutorial/blob/master/images/arithmetic.png?raw=true)
 
 * The [-] object takes an instantaneous numeric data value into its hot inlet, and subtracts whatever numeric parameter value you specify from it.
 * The [*] object takes an instantaneous numeric data value into its hot inlet, and multiplies it by whatever numeric parameter value you specify.
@@ -57,6 +66,9 @@ The other arithmetic objects follow this same pattern of operation, and otherwis
 * The [%] or [mod] object - called “modulo” might seem a bit strange, but is immensely useful for rhythmic, sequencing & musical applications. It calculates the whole number remainder of a division operation: for example, if you were to divide 11 by 4 using the long division you might have learned in elementary school, you’d get an answer of “two with a remainder of three”. A modulo operation would ignore the “two” and output just the "remainder of three” (3). Like the other arithmetic objects, it takes an instantaneous numeric data value into its hot inlet, and performs the operation by whatever numeric parameter value you specify. You can type ‘mod’ into an object box, or just type the ‘%’ symbol.
 
 For any of these objects, you can type a default parameter in the object box, and update/override that value by connecting a number box (or any box or UI element that outputs numeric data) to the cold inlet. The arithmetic objects are very useful for taking an data range and scaling it to another purpose.
+
+## Hot & Cold Inlets
+[https://youtu.be/d4SKd6GgeHk](https://youtu.be/d4SKd6GgeHk)
 
 ***
 # The Comparison Objects
@@ -70,6 +82,8 @@ In programming terms, a conditional is a statement that evaluates to true or fal
  
 The comparison objects we have in PD are:
 
+![Comparison Objects](https://github.com/qmkarriem/pd-tutorial/blob/master/images/comparison.png?raw=true)
+
 * The [>] object takes an instantaneous float value into its hot inlet and compares it to whatever float parameter you specify. If the value received in the hot inlet is greater than the parameter, it outputs a 1 from its outlet. Otherwise, it outputs a 0.
 * The [<] object takes an instantaneous float value into its hot inlet and compares it to whatever float parameter you specify. If the value received in the hot inlet is less than the parameter, it outputs a 1 from its outlet. Otherwise, it outputs a 0.
 * The [>=] object takes an instantaneous float value into its hot inlet and compares it to whatever float parameter you specify. If the value received in the hot inlet is greater than or equal to the parameter, it outputs a 1 from its outlet. Otherwise, it outputs a 0.
@@ -81,4 +95,8 @@ The comparison objects we have in PD are:
 # Bang
 As previously noted, “bang” exists as both a special message and as a UI element. We can create the bang message by simply creating a message box and typing ‘bang’ into it. We create the bang UI element by pressing **Shift + Command + B** or selecting **Put > Bang** in the PD program menu. You can think of bang as a trigger for a control object’s process. Let’s go back to our earlier example with the [+] object and it’s hot and cold inlets. From what we’ve learned so far, we’d need a change in data to the hot inlet to trigger an addition operation and send data from the outlet of the [+] object.
 
+![Bang 1](https://github.com/qmkarriem/pd-tutorial/blob/master/images/bang1.png?raw=true)
+
 What if we wanted to trigger a calculation result without changing the value at the hot inlet? We could use a bang to do so, and we could use it similarly for the other objects we’ve learned about in this unit, and many, many others. Think of the bang message as saying to any data object: “do the thing that you do, right now”. 
+
+![Bang 2](https://github.com/qmkarriem/pd-tutorial/blob/master/images/bang2.png?raw=true)
